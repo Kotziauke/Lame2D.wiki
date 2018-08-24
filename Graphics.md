@@ -39,7 +39,7 @@ Use to copy a fragment of an existing graphic to a new one.
 
 ```C
 lmGraphic* lmGraphic_Copy(lmGraphic* lmGraphic_Pointer,
-                          lmRectangle lmGraphic_Recntagle)
+                          lmRectangle lmGraphic_Rectangle)
 ```
 
 ### Function parameters
