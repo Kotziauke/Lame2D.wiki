@@ -1,0 +1,21 @@
+### Navigation:
+
+* [Home](Home)
+* [Installing](Installing)
+* [Documentation](Documentation)
+    * [Type definitions](Type-definitions)
+    * [Enumerations](Enumerations)
+    * [Functions](Functions)
+        * [General](General)
+        * [Window](Window)
+        * [Stack](Stack)
+        * [Keyboard](Keyboard)
+        * [Screen](Screen)
+        * [Drawing](Drawing)
+        * [Fonts](Fonts)
+        * [Graphics](Graphics)
+        * [Music](Music)
+        * [Sounds](Sounds)
+        * [Maps](Maps)
+* [Known bugs](Known-bugs)
+
