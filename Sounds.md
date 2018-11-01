@@ -49,7 +49,7 @@ void lmSound_Control(lmSound* lmSound_Pointer,
 | --- | --- |
 | [lmSound](Type-definitions#lmsound)* lmSound_Pointer | A pointer to the sound loaded by [lmSound_Load](Sounds#lmsound_load) function. |
 | [lmAction](Enumerations#lmaction) lmSound_Action | A playback action. |
-| int lmSound_Fade | A number of miliseconds to fade in or fade out the sound, pass 0 to do not use this effect. |
+| int lmSound_Fade | A number of miliseconds to fade in or fade out the sound, pass 0 to not use this effect. |
 | [lmBool](Enumerations#lmbool) lmSound_Loop | Pass [lmTrue](Enumerations#lmbool) to loop the sound, otherwise pass [lmFalse](Enumerations#lmbool). |
 
 ### Remarks
